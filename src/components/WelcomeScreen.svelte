@@ -8,7 +8,7 @@
     <p
       class="font-sans text-md md:text-2xl text-center font-bold text-gray-900 dark:text-gray-200 p-6 mx-4 md:mx-32"
     >
-      Let's Meet - Hi, I am Abhishek. And You are? :)
+      Let's talk - wanna introduce each other ;)
       
     </p>
   </div>
